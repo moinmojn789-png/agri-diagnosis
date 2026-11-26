@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AgriDiagnose</string>
+    <string name="tagline_offline">100% ऑफ़लाइन • बिना इंटरनेट के कार्यरत</string>
+    <string name="nav_home">खेत</string>
+    <string name="nav_scan">स्कैन</string>
+    <string name="nav_library">ज्ञानकोश</string>
+    <string name="nav_history">इतिहास</string>
+    <string name="airplane_verified">एयरप्लेन मोड सत्यापित</string>
+    <string name="offline_ready">ऑफ़लाइन एआई तैयार</string>
+    <string name="scan_leaf_cta">पत्ती स्कैन करें</string>
+    <string name="pick_gallery_cta">गैलरी से चुनें</string>
+    <string name="offline_lab_title">ऑफ़लाइन एआई लैब</string>
+    <string name="camera_permission_title">कैमरा अनुमति आवश्यक है</string>
+    <string name="camera_permission_desc">AgriDiagnose पत्तियों की जांच पूरी तरह से आपके फ़ोन पर ऑफ़लाइन करता है। कोई भी फ़ोटो इंटरनेट पर नहीं भेजी जाती।</string>
+    <string name="grant_camera_permission">कैमरा चालू करें</string>
+</resources>

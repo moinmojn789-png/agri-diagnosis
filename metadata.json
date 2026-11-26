@@ -1,0 +1,6 @@
+{
+  "name": "AgriDiagnose",
+  "description": "Offline AI crop disease detection app with CameraX live leaf scanning, TensorFlow Lite on-device inference, local Room history, and embedded multilingual treatment encyclopedia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

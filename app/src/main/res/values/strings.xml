@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">AgriDiagnose</string>
+    <string name="tagline_offline">100% On-Device • Zero Internet Required</string>
+    <string name="nav_home">Field</string>
+    <string name="nav_scan">Scan</string>
+    <string name="nav_library">Library</string>
+    <string name="nav_history">History</string>
+    <string name="airplane_verified">Airplane Mode Verified</string>
+    <string name="offline_ready">Offline Engine Ready</string>
+    <string name="scan_leaf_cta">Scan Crop Leaf</string>
+    <string name="pick_gallery_cta">Pick From Gallery</string>
+    <string name="offline_lab_title">Offline AI Lab</string>
+    <string name="camera_permission_title">Camera Access Needed</string>
+    <string name="camera_permission_desc">AgriDiagnose uses your camera strictly on-device to scan leaves offline. No images ever leave your phone.</string>
+    <string name="grant_camera_permission">Enable Camera</string>
+</resources>
